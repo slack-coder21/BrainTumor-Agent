@@ -1,12 +1,12 @@
 # BrainTumor-Agent
 
-BrainTumor-Agent is an AI Agent version of the original YOLOv8 brain tumor project. It keeps YOLOv8 as the vision tool, then adds tool orchestration, structured report generation, case memory, history queries, model metric summaries, and an independent Agent GUI.
+BrainTumor-Agent is a research-oriented brain tumor imaging assistant built on YOLOv8 segmentation and agent-based tool orchestration. The system integrates local tumor segmentation, quantitative image metrics, structured auxiliary reporting, case-memory management, model metric summaries, and desktop/web interaction interfaces.
 
 ## Medical Disclaimer
 
 This system is only for medical imaging assistance, research demos, and teaching. It cannot replace professional diagnosis, treatment advice, pathology, or clinical decision making.
 
-## What Is New In The Agent Version
+## System Capabilities
 
 - `agent/brain_tumor_agent.py`: routes user requests and calls tools.
 - `tools/tumor_detector.py`: YOLOv8 detection/segmentation tool.
@@ -195,6 +195,6 @@ Web features:
 - If training loads the wrong dataset, check `BRAIN_TUMOR_DATASET_ROOT` and regenerate `brain_tumor.yaml` safely with `python train2.py --prepare-only --skip-clean`.
 - If the LLM provider is unavailable, the Agent now falls back to the local YOLO report instead of failing the whole image analysis.
 
-## Resume Project Description
+## Project Summary
 
-Built a brain tumor imaging assistant Agent based on YOLOv8 and LLM tool orchestration. The system wraps tumor segmentation, image metric extraction, structured report generation, model metric reading, and SQLite case memory as callable tools, enabling automatic MRI analysis, case persistence, history query, and assistant-style explanation through a PyQt GUI and command line demo.
+This project implements a brain tumor imaging assistance system based on YOLOv8 segmentation and LLM-compatible tool orchestration. It encapsulates tumor segmentation, image metric extraction, structured report generation, training-metric summarization, and SQLite case-memory management as modular tools. The system supports automatic MRI image analysis, case persistence, historical case queries, and assistant-style result explanation through command-line, PyQt, FastAPI, and React interfaces.
